@@ -1,16 +1,36 @@
-# sayi_tahmini
+# Number Guessing Game
 
-A new Flutter project.
+Flutter number guessing game with five attempts, directional hints and a result screen.
 
-## Getting Started
+**Türkçe:** 0–100 arasında üretilen sayıyı beş denemede bulmaya dayalı Flutter oyunu.
 
-This project is a starting point for a Flutter application.
+## Technology
 
-A few resources to get you started if this is your first Flutter project:
+Flutter · Dart · dart:math
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## What it demonstrates
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Generate a random integer from 0 to 100.
+- Track five attempts and show higher/lower hints.
+- Navigate to a win/loss screen and start another round.
+
+## Getting started
+
+Use a Flutter SDK whose bundled Dart version satisfies `>=3.3.1 <4.0.0` (see `pubspec.yaml`). Select a Flutter device or emulator. 
+
+```sh
+flutter pub get
+flutter run
+```
+
+Keep the asset folders in the repository; they are declared in `pubspec.yaml`.
+
+## Code map
+
+- [`lib/tahminEkrani.dart`](<lib/tahminEkrani.dart>): random number, attempts and comparison logic
+- [`lib/ResultScreen.dart`](<lib/ResultScreen.dart>): win/loss display
+- [`lib/main.dart`](<lib/main.dart>): home screen
+
+## Current scope
+
+A small state and navigation exercise. The current guess handler uses `int.parse` without input validation; nonnumeric input can throw an exception.
